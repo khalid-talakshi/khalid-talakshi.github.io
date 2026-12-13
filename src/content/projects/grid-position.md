@@ -15,6 +15,9 @@ links:
   - type: "github"
     href: "https://github.com/khalid-talakshi/grid-position-research"
     label: "Github Repo"
+  - type: "download"
+    href: "/grid-position-importance.pdf"
+    label: "Read the paper"
 technologies:
   - "Python"
   - "PyMC"
