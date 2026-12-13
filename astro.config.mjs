@@ -4,7 +4,9 @@ import { defineConfig } from "astro/config";
 import react from "@astrojs/react";
 
 import mdx from "@astrojs/mdx";
+import rehypeKatex from "rehype-katex";
 import rehypeMermaid from "rehype-mermaid";
+import remarkMath from "remark-math";
 
 import tailwindcss from "@tailwindcss/vite";
 
@@ -12,11 +14,13 @@ import tailwindcss from "@tailwindcss/vite";
 export default defineConfig({
   integrations: [react(), mdx()],
   markdown: {
+    remarkPlugins: [remarkMath],
     syntaxHighlight: {
       type: "shiki",
       excludeLangs: ["mermaid"],
     },
     rehypePlugins: [
+      rehypeKatex,
       [
         rehypeMermaid,
         {
